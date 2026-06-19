@@ -1,0 +1,20 @@
+Sistema operativo
+es el programa base de la 
+computadora 
+
+Node.js
+es un entorno de ejecución de javaScript
+fuera del navegador permite ue tu
+código js corra en el servidor para 
+crear APIS
+
+Aplicación server.jS
+es el programa  completo 
+que usa el usuario atravez de un navegador 
+incluye el frontend 
+
+Puerto
+es un número que 
+identifica un canal de comunicación 
+en el servidor  sirve para que
+tu aplicaciones se escuche peticiones 
